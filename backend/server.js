@@ -30,7 +30,7 @@ app.use((_req, res, next) => {
 // Middlewares
 app.use(express.json({ limit: "256kb" }));
 
-const defaultOrigins = ["http://localhost:5173","http://localhost:5174", "http://localhost:5175"];
+const defaultOrigins = ["http://localhost:5173","http://localhost:5174", "http://localhost:5175","https://prescripto-ai-powered-frontend.onrender.com","https://prescripto-ai-powered-admin.onrender.com"];
 const envOrigins = [process.env.FRONTEND_URL, process.env.ADMIN_URL]
     .filter((u) => typeof u === "string" && u.trim())
     .map((u) => u.trim());
