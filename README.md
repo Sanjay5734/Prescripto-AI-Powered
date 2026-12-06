@@ -4,6 +4,8 @@ Prescripto AI is a full-stack healthcare appointment booking platform enhanced w
 
 The platform allows patients to discover doctors, check availability, book appointments, and manage their appointments. It also features an AI-powered conversational assistant that understands platform-related queries and helps users interact with appointment services through natural language.
 
+## LIVE: https://prescripto-ai-powered-frontend.onrender.com/
+
 ## ✨ Key Features
 
 ### 👨‍⚕️ Doctor Appointment Platform
