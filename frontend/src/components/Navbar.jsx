@@ -57,7 +57,7 @@ const Navbar = () => {
 
         {/* Admin Panel */}
         <a
-          href='http://localhost:5174/'
+          href='https://prescripto-ai-powered-admin.onrender.com'
           target='_blank'
           rel='noopener noreferrer'
           className='border border-primary text-primary px-4 py-1.5 rounded-full font-medium hover:bg-primary hover:text-white transition-all duration-300'
